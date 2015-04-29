@@ -6,7 +6,6 @@ _Now, xScript only has base logical tag, other tag is working in progress, like 
 Example:
 
 `<?xml version="1.0"?>`
-
 `<script xmlns="xScript">`
 	`<method name="main">`
 		`<call name="listArray" ref="{[1,2,3,5,7,11]}"/>`
@@ -18,13 +17,16 @@ Example:
 	`</method>`
 `</script>`
 
+
 The output:
+
 `1`
 `2`
 `3`
 `5`
 `7`
 `11`
+
 
 
 ***
