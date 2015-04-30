@@ -52,10 +52,18 @@ _main-method_ -- xScript will find the method with this name to invoke. The defa
 
 &lt;set&gt;, &lt;method&gt;, &lt;include&gt;
 
+### Variable
+
+@xScript -- the name of script.
+
+@home -- if you use xml file, the value is the path of the folder that the file place, otherwise, the value is use's directory.
+
 ### Example
 	<?xml version="1.0"?>
 	<script name="example" main-method="main"> 
 		<method name="main">  
+			<println>Name: {@xScript}</println>
+			<println>Home: {@home}</println>
 		</method>  
 	</script>
 
