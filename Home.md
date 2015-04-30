@@ -37,7 +37,6 @@ The output:
 
 ***
 ***
-***
 
 # &lt;script&gt;
 
@@ -45,7 +44,8 @@ Every xScript doc should start with &lt;script&gt; tag.
 
 ### Attribute
 
-_name_ -- The name of this script, this name will store to variable _@xScript_, you can use {@xScript} to get the value of this attribute.
+_name_ -- the name of this script, this name will store to variable _@xScript_, you can use {@xScript} to get the value of this attribute.
+
 _main-method_ -- xScript will find the method with this name to invoke. The default vaue is _main_, so if this tag do not have this attribute, the method with the name _'main'_ will be invoked.
 
 ### Sub-elements
@@ -62,4 +62,49 @@ _main-method_ -- xScript will find the method with this name to invoke. The defa
 ***
 
 # &lt;set&gt;
+
+Initial a variable with specify value.
+
+### Attribute
+
+_var_ -- the name of variable.
+
+_value_ -- the value.
+
+_default_ -- the default value when attribute _value_ is empty.
+
+### Sub-elements
+
+&lt;condition&gt;
+
+### Modifier
+
+_set_ support two modifier: _public_, _final_. 
+
+_public_ means this variable is publics, it can be used anywhere. The &lt;set&gt; under &lt;script&gt; is publics automatically.
+
+_final_ means this variable can't be changed anymore.
+
+### Example
+
+	<set var="result" value="1">
+		<condition cond="{result}==0" value="2"/>
+		<condition cond="{result}==1" value="3"/>
+		<condition cond="{result}==2" value="4"/>
+	</set>
+	<set var="public final my_var" value="1" />
+
+***
+
+# &lt;condition&gt;
+
+Sub-element of _Set_, the condition check for _Set_.
+
+### Attribute
+
+cond -- the condition.
+
+value -- the value.
+
+***
 
