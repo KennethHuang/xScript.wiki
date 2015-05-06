@@ -87,7 +87,7 @@ _default_ -- the default value when attribute _value_ is empty.
 
 ### Modifier
 
-_set_ support two modifier: _public_, _final_. 
+_set_ support two modifiers: _public_, _final_. 
 
 _public_ means this variable is publics, it can be used anywhere. The &lt;set&gt; under &lt;script&gt; is publics automatically.
 
@@ -115,4 +115,47 @@ cond -- the condition.
 value -- the value.
 
 ***
+
+# &lt;method&gt;
+
+A method tag.
+
+### Attribute
+
+name -- the name of method.
+
+param -- the parameters.
+
+### Sub-elements
+
+All except for &lt;method&gt;, &lt;script&gt;, &lt;include&gt;
+
+### Modifier
+
+the _param_ suport 3 modifiers: _final_, _required_, _default_.
+
+_final_ means this parameter can't be changed anymore.
+
+_required_ means this parameter is required, when this method is called.
+
+_default_ means default value when this parameter is blank.
+
+### Example
+	<method name="method1" param="required var1, final required var2, final var3, default({'abc'}) var4">
+		...
+	</method>
+
+***
+
+# &lt;call&gt;
+
+invoke the method.
+
+### Attribute
+
+name -- the name of method.
+
+var -- the variable store the value of method's return value.
+
+other attribute, the parameter of method.
 
