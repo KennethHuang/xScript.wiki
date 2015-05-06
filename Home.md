@@ -3,7 +3,7 @@ Welcome to the ExpL wiki!
 **_* Now, xScript only has base logical tag, other tags are working in progress, like database, io, user interface, etc_**
 
 **xScript use [ExpL](https://github.com/KennethHuang/ExpL) to parse expressions.  
-To avoid class verion conflict, I use JBoss Modules. All .jar files that xScript reply on, is in _modules_ folder.   
+To avoid class verion conflict, I use JBoss Modules. All jar files that xScript reply on, is in _modules_ folder.   
 The _bin_ folder has bat file to start xScript through JBoss Modules.**  
 
 
@@ -159,3 +159,9 @@ var -- the variable store the value of method's return value.
 
 other attribute, the parameter of method.
 
+***
+***
+
+# The scope of variable
+
+# The namespace of xScript doc
