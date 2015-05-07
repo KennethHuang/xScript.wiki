@@ -80,7 +80,7 @@ _xmlns:function.&lt;namespace&gt;="&lt;ExpL extension package&gt;"_
 	<?xml version="1.0"?>
 	<script name="example" xmlns:yours="your.xscript.package" xmlns:f.yours="your.expl.package"> 
 		<method name="main">  
-			<your:yourelement attribute="{#your:yourfunction()}"/>
+			<yours:yourelement attribute="{#yours:yourfunction()}"/>
 		</method>  
 	</script>
 
