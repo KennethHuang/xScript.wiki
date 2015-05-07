@@ -57,6 +57,14 @@ _kenh.xscript.annotation.Text_ -- specify whether this element is support text o
 # Load your own element
 
 1) The easy way is use _xmlns_ attribute of xml doc.  
+
+	<?xml version="1.0"?>
+	<script name="example" xmlns:yours="your.xscript.package" xmlns:f.yours="your.expl.package"> 
+		<method name="main">  
+			<yours:yourelement attribute="{#yours:yourfunction()}"/>
+		</method>  
+	</script>
+
 2) use _kenh.xscript.Environment.setElementPackage(String, String)_ method   
 3) use _kenh.xscript.Extension_. (It use class _java.util.ServiceLoader_ to load. Please see _java.util.ServiceLoader_ for more detail)
 
