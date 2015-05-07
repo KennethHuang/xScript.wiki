@@ -36,14 +36,31 @@ Example:
 
 # Annotation
 
-_kenh.xscript.annotation.Attribute_ -- specify the attribute of element.
-_kenh.xscript.annotation.IgnoreSuperClass_ -- ignore super class's all processing method.
-_kenh.xscript.annotation._
-_kenh.xscript.annotation._
-_kenh.xscript.annotation._
-_kenh.xscript.annotation._
-_kenh.xscript.annotation._
-_kenh.xscript.annotation._
+_kenh.xscript.annotation.Attribute_ -- specify the attribute of element.  
+
+_kenh.xscript.annotation.IgnoreSuperClass_ -- ignore super class's all processing method.  
+
+_kenh.xscript.annotation.Exclude_ -- List all illegal sub elements.  
+
+_kenh.xscript.annotation.Include_ -- List all legal sub elements and the amount.  
+
+_kenh.xscript.annotation.Primal_ -- the attribute's value will not be parsed by Parser. For example, "{1+1}", without this annotation, the attribute value is "2"; with this annotation, the value is "{1+1}".  
+
+_kenh.xscript.annotation.Processing_ -- specify the processing method.  
+
+_kenh.xscript.annotation.Reparse_ -- the value of attribute will be parsed again. For example, "{1+1}+1", with this annotation, it just like "{{1+1}+1}", then attribute value is "3", not "2+1".  
+
+_kenh.xscript.annotation.Text_ -- specify whether this element is support text or nor.
+
+***
+
+# Load your own element
+
+1) The simple way is use _xmlns_ attribute of xml doc.  
+2) use _kenh.xscript.Environment.setElementPackage(String, String)_ method   
+3) use _kenh.xscript.Extension_. (It use class _java.util.ServiceLoader_ to load. Please see _java.util.ServiceLoader_ for more detail)
+
+
 
 
 
