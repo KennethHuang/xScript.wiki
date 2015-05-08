@@ -377,8 +377,32 @@ _url_ -- the url.
 
 # &lt;debug&gt;
 
-For debug, still in development. 
+Show debug dialog, list all variables and allow you to test ExpL expression.
 
+### Attribute 
+
+_cond_ -- the condition.   
+
+***
+
+# &lt;print&gt;, &lt;println&gt;
+
+System standard output. &lt;println&gt; is with link break.
+
+### Attribute 
+
+_value_ -- the value you want to output.   
+_trim_ -- omit the leading and trailing whitespace.   
+
+### Text
+
+These two elements allow text, text is the context you want to output. Same as attribute _value_.
+
+### Example
+
+	<print value="{1+1}"/>
+	<println/>
+	<println>{1+1}</println>
 
 ***
 ***
