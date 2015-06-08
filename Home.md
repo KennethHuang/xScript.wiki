@@ -2,10 +2,11 @@ Welcome to the ExpL wiki!
 
 **_* Now, xScript define the base logical tag, other tags are working in progress, like io, user interface, etc_**
 
-**xScript.dtabase is release. Please visit [xScript.database](https://github.com/KennethHuang/xScript.database) for more detail. **
+**xScript.dtabase is release. Please visit [xScript.database](https://github.com/KennethHuang/xScript.database) for more detail.**
 
-**xScript use [ExpL](https://github.com/KennethHuang/ExpL) to parse expressions.  
-To avoid class verion conflict, I use JBoss Modules. All jar files that xScript reply on, is in _modules_ folder.   
+**xScript use [ExpL](https://github.com/KennethHuang/ExpL) to parse expressions.**
+  
+**To avoid class verion conflict, I use JBoss Modules. All jar files that xScript reply on, is in _modules_ folder.   
 The _bin_ folder has bat file to start xScript through JBoss Modules.**  
 
 
