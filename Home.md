@@ -1,6 +1,8 @@
 Welcome to the ExpL wiki!
 
-**_* Now, xScript only has base logical tag, other tags are working in progress, like database, io, user interface, etc_**
+**_* Now, xScript define the base logical tag, other tags are working in progress, like io, user interface, etc_**
+
+**xScript.dtabase is release. Please visit [xScript.database](https://github.com/KennethHuang/xScript.database) for more detail. **
 
 **xScript use [ExpL](https://github.com/KennethHuang/ExpL) to parse expressions.  
 To avoid class verion conflict, I use JBoss Modules. All jar files that xScript reply on, is in _modules_ folder.   
@@ -403,6 +405,27 @@ These two elements allow text, text is the context you want to output. Same as a
 	<print value="{1+1}"/>
 	<println/>
 	<println>{1+1}</println>
+
+***
+
+# &lt;catch&gt;
+
+When EXCEPTION is return (process metod return EXCEPTION), the sub-elements of this element will be invoked. 
+`kenh.xscript.database.elements.Execute` is the example of EXCEPTION.
+
+### Example
+
+	<!--the example use xScript.database-->
+	<d:execute var="result" ref="conn">
+		<![CDATA[ INSERT INTO TABLE1 (str_col,num_col,bo_col,date_col) VALUES(NULL, NULL, NULL, NULL, NULL) ]]>
+	</d:execute>
+	<catch> 
+		<d:rollback ref="conn"/> 
+	</catch> 
+
+### Variable
+
+_@exception_ - The exception.
 
 ***
 ***
