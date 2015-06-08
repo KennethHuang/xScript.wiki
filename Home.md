@@ -409,6 +409,19 @@ These two elements allow text, text is the context you want to output. Same as a
 
 ***
 
+# &lt;param&gt;
+
+Provide the parameter for parent element. 
+
+### Attribute
+
+_name_ -- the name of this parameter.  
+_value_ -- the value of this parameter.  
+_default_ -- the default value of this parameter.  
+_link_ -- link another parameter. When use link parameter, it means use another parameter's value.  
+
+***
+
 # &lt;catch&gt;
 
 When EXCEPTION is return (process metod return EXCEPTION), the sub-elements of this element will be invoked. 
